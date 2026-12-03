@@ -48,5 +48,5 @@ int main()
 // You have 3 cookies and their sizes are big enough to gratify all of the children,
 // You need to output 2.
 
-Time Complexity: O(n log n + m log m)
-Space Complexity: O(1) auxiliary space, excluding the sorting recursion stack, which typically requires O(log(max(n, m))) space with std::sort.
+// Time Complexity: O(n log n + m log m)
+// Space Complexity: O(1) auxiliary space, excluding the sorting recursion stack, which typically requires O(log(max(n, m))) space with std::sort.
