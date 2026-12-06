@@ -64,4 +64,6 @@ int main()
 // Output: [[1,2],[3,10],[12,16]]
 // Explanation: Because the new interval [4,8] overlaps with [3,5],[6,7],[8,10].
 
-//
+// Time Complexity: O(n)
+// Space Complexity: O(n) for the result array.
+// Auxiliary Space Complexity: O(1), excluding the returned result.
